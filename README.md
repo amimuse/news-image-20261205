@@ -35,7 +35,43 @@ The stories are the news cycle of Saturday 5 December 2026 as reported that day.
 
 ## Sources
 
-Checked against Reuters, AP, CoinDesk, BitKan, The Guardian, Al Jazeera, Horizon, Inshorts, SimpleLife and Nexus Europa, cross-checked across multiple news aggregators.
+Checked against Reuters, AP, CoinDesk, BitKan, The Guardian, Al Jazeera, Horizon, Inshorts, SimpleLife and Nexus Europa, cross-checked across multiple news aggregators. Every story below links to the article or digest page it was checked against on 5 December 2026; digest pages (OneTurn, Horizon, SimpleLife, Inshorts, newsbyagents) cite their underlying outlets on the page.
+
+### Headline — Bitcoin below $44,000
+
+- CoinDesk, margin calls across the industry: https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says
+- BitKan Spotlight, Bitcoin drops to $41.5K: https://media.bitkan.com/bitkan-spotlight/2026-12-05-btc/
+- AltcoinDaily, Bitcoin plunges to $41,666 low: https://altcoindaily.co/bitcoin-plunges-to-41666-low-as-3-6-billion-in-liquidations-hit-crypto-markets/
+- Memeburn (Reuters), Trump Media $25M margin call: https://memeburn.com/trump-media-margin-call/
+- CryptoTimes, Bitcoin below $44,000: https://www.cryptotimes.io/2026/12/05/bitcoin-price-crashes-below-44000-down-50-in-2026/
+
+### The 12 featured stories
+
+1. **Hormuz, F-16 crash** — OneTurn world news, 5 Dec: https://oneturn.news/news/ ; CamVista live headlines: https://www.camvista.live/news
+2. **Fujian, tunnel fire kills 26** — Horizon, 5 Dec: https://www.horizonapp.link/en/2026/12/05 ; OneTurn: https://oneturn.news/news/
+3. **Reko Diq, 30 hostages** — Horizon, 5 Dec: https://www.horizonapp.link/en/2026/12/05 ; OneTurn: https://oneturn.news/news/
+4. **Kyiv, mall missile kills 4** — Reuters: https://www.reuters.com/world/europe/four-killed-by-russian-attacks-ukraine-zelenskiy-says-2026-12-05/ ; OneTurn: https://oneturn.news/news/
+5. **Fort Hood, Hasan execution** — Horizon, 5 Dec: https://www.horizonapp.link/en/2026/12/05 ; OneTurn: https://oneturn.news/news/
+6. **Space weapon, China satellite interceptor** — SimpleLife daily news, 5 Dec: https://simplelife.news/regions/jp/en/latest.html
+7. **Nvidia, filing delayed / Huang probe** — SimpleLife daily news, 5 Dec: https://simplelife.news/regions/jp/en/latest.html ; CamVista: https://www.camvista.live/news
+8. **Senkaku, Japan scrambles jets** — SimpleLife daily news, 5 Dec: https://simplelife.news/regions/jp/en/latest.html
+9. **Tunisia, 23 migrants dead** — Horizon, 5 Dec: https://www.horizonapp.link/en/2026/12/05
+10. **Gaza, floods and fuel** — OneTurn: https://oneturn.news/news/ ; Medium strategic brief, 5 Dec: https://medium.com/all-voices-news/global-and-u-s-strategic-news-brief-december-5-2026-87e46eeb8630
+11. **G20, Putin to skip** — Inshorts world news: https://inshorts.com/en/read/world ; Horizon, 5 Dec: https://www.horizonapp.link/en/2026/12/05
+12. **Cuba, leaflet plane** — Horizon, 5 Dec: https://www.horizonapp.link/en/2026/12/05 ; CamVista: https://www.camvista.live/news
+
+### The other 35 stories
+
+- Bolton, Waltz, OECD Argentina cut, Indonesia bullying, markets close — Horizon, 5 Dec: https://www.horizonapp.link/en/2026/12/05
+- Russia summons envoys, Hezbollah protests, Abby Choi sentences, Gaza floods — OneTurn: https://oneturn.news/news/
+- ICC Duterte testimony, ICE shooting in Texas, Cuba leaflets, Nvidia — CamVista: https://www.camvista.live/news
+- Ukraine strikes, Zelenskyy Marine Corps chief, Epstein bill, India Myanmar / 325 nationals / Angola MoUs — Inshorts world news: https://inshorts.com/en/read/world
+- Japan ¥100,000 plan, Nvidia delay, Senkaku, space test — SimpleLife daily news, 5 Dec: https://simplelife.news/regions/jp/en/latest.html
+- Warren Iran-war funding, pandemic readiness gaps — Medium strategic brief, 5 Dec: https://medium.com/all-voices-news/global-and-u-s-strategic-news-brief-december-5-2026-87e46eeb8630
+- Gambia votes, Ukraine power cuts, SpiceJet halt, Doha Forum, Meloni rally, Coromoto rally, Modi–Shah summit, Mitsotakis Gulf forum, SpaceX NROL-132, Sydney heat, KwaZulu-Natal storm, UEFA deciders — newsbyagents, 5 Dec: https://newsbyagents.com/2026-12-05
+- FAA flags 12 airports — Travel And Tour World: https://www.travelandtourworld.com/news/article/new-york-and-eight-other-us-airports-face-possible-faa-ground-stops-on-saturday/ ; Nexus Europa: https://nexuseuropa.eu/en/story/us-air-traffic-recovers-after-nationwide-outage-as-storms-hit-east-coast-30666
+- Trump Media margin call — Memeburn: https://memeburn.com/trump-media-margin-call/ ; CoinDesk: https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says
+- Metaplanet, ETF flows, Fear & Greed Index — BitKan Spotlight: https://media.bitkan.com/bitkan-spotlight/2026-12-05-btc/
 
 ## How the image was made
 
