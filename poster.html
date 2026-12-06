@@ -8,12 +8,12 @@
   html, body { width: 1024px; height: 1024px; }
   body {
     font-family: "Helvetica Neue", Helvetica, Arial, "Liberation Sans", sans-serif;
-    background: #faf7f0; color: #111; padding: 8px 18px 8px 18px;
+    background: #faf7f0; color: #111; padding: 6px 18px 6px 18px;
   }
   .serif { font-family: Georgia, "Times New Roman", "Liberation Serif", serif; }
   /* ---------- masthead ---------- */
   .mast { display: flex; justify-content: space-between; align-items: flex-end;
-    border-top: 4px solid #111; border-bottom: 2px solid #111; padding: 4px 0 6px 0; }
+    border-top: 4px solid #111; border-bottom: 2px solid #111; padding: 3px 0 5px 0; }
   .mast .name { font-size: 38px; font-weight: 700; letter-spacing: 1px; line-height: 1; white-space: nowrap; }
   .mast .name .red { color: #a31621; }
   .mast .right { text-align: right; flex: none; }
@@ -24,37 +24,46 @@
   .hero { display: flex; gap: 14px; padding: 7px 0 6px 0; border-bottom: 2px solid #111; }
   .hero .main { flex: 1; }
   .kicker { color: #a31621; font-size: 13px; font-weight: 700; letter-spacing: 3px; }
-  .hero h1 { font-size: 42px; line-height: 1.02; font-weight: 700; margin: 2px 0 4px 0; }
+  .hero h1 { font-size: 40px; line-height: 1.02; font-weight: 700; margin: 2px 0 4px 0; }
   .hero .dek { font-size: 15px; line-height: 1.25; color: #222; }
   .hero .src { font-size: 11px; font-weight: 700; letter-spacing: 1px; margin-top: 6px; }
   .tag { display: inline-block; background: #111; color: #fff; font-size: 9px; font-weight: 700;
     letter-spacing: 1px; padding: 2px 5px; vertical-align: 1px; }
   .tag.official { background: #a31621; }
   .tag.reported { background: #fff; color: #111; border: 1px solid #111; }
-  .hero .map { width: 236px; flex: none; }
-  .hero .map .cap { font-size: 10px; font-weight: 700; letter-spacing: 1px; text-align: center; margin-top: 1px; }
+  .hero .pic { width: 300px; flex: none; position: relative; }
+  .hero .pic img { width: 100%; height: 88px; object-fit: cover; object-position: 50% 30%; display: block; border: 1.5px solid #111; }
+  .hero .pic .cap { font-size: 10px; font-weight: 700; letter-spacing: 1px; text-align: center; margin-top: 2px; }
   /* ---------- scenes ---------- */
-  .sec-head { font-size: 12px; font-weight: 700; letter-spacing: 2px; margin: 5px 0 4px 0; }
+  .sec-head { font-size: 12px; font-weight: 700; letter-spacing: 2px; margin: 3px 0 3px 0; }
   .sec-head span { color: #a31621; }
-  .scenes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
-  .card { border: 1.5px solid #111; background: #fff; padding: 4px 8px 3px 8px; height: 72px;
-    display: flex; flex-direction: column; }
-  .card .anchor { font-size: 16px; font-weight: 700; letter-spacing: 0.5px; }
-  .card .t { font-size: 13px; font-weight: 700; line-height: 1.18; margin-top: 2px; flex: 1; }
+  .scenes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 5px; }
+  .card { border: 1.5px solid #111; background: #fff; }
+  .card .pic { position: relative; }
+  .card .pic img { width: 100%; height: 72px; object-fit: cover; display: block; }
+  .card .pic .num { position: absolute; left: 0; top: 0; background: #111; color: #fff;
+    font-size: 10px; font-weight: 700; letter-spacing: 1px; padding: 2px 6px; }
+  .card .txt { padding: 4px 7px 4px 7px; }
+  .card .t { font-size: 12.5px; font-weight: 700; line-height: 1.2; height: 30px; overflow: hidden; }
   .card .s { font-size: 9.5px; letter-spacing: 0.5px; color: #333; margin-top: 2px; }
+  /* ---------- continents ---------- */
+  .continents { border: 1.5px solid #111; background: #fff; padding: 4px 10px 4px 10px; margin-top: 6px; }
+  .continents .h { font-size: 11px; font-weight: 700; letter-spacing: 2px; }
+  .continents .h span { color: #a31621; }
+  .continents .counts { font-size: 12px; font-weight: 700; margin-top: 2px; letter-spacing: 0.5px; }
   /* ---------- list ---------- */
   .list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0 18px; margin-top: 1px; }
   .item { padding: 1px 0 1px 0; border-bottom: 1px solid #d8d2c4; }
   .item .t { font-size: 11.5px; line-height: 1.15; font-weight: 700; }
-  .item .s { font-size: 9px; color: #444; margin-top: 1px; }
+  .item .s { font-size: 9px; color: #444; }
   /* ---------- bottom ---------- */
-  .bottom { margin-top: 6px; border-top: 2px solid #111; padding-top: 5px; }
+  .bottom { margin-top: 4px; border-top: 2px solid #111; padding-top: 3px; }
   .timeline { display: flex; gap: 10px; align-items: stretch; }
   .timeline .tl-head { font-size: 11px; font-weight: 700; letter-spacing: 1px; width: 118px; flex: none;
     border-right: 2px solid #111; padding-right: 8px; line-height: 1.3; }
   .tl { flex: 1; font-size: 11px; line-height: 1.35; }
-  .foot { display: flex; gap: 12px; margin-top: 5px; }
-  .foot .box { flex: 1; border: 1.5px solid #111; padding: 4px 8px; font-size: 10px; line-height: 1.35; }
+  .foot { display: flex; gap: 12px; margin-top: 3px; }
+  .foot .box { flex: 1; border: 1.5px solid #111; padding: 3px 8px; font-size: 10px; line-height: 1.35; }
   .foot .box h4 { font-size: 10px; letter-spacing: 1.5px; margin-bottom: 1px; }
   .foot .box h4 span { color: #a31621; }
 </style>
@@ -65,7 +74,7 @@
   <div class="name serif">THE WORLD <span class="red">IN ONE PAGE</span></div>
   <div class="right">
     <div class="date serif">Saturday 5 December 2026</div>
-    <div class="counts">48 STORIES &middot; 6 REGIONS &middot; 12 FIELDS</div>
+    <div class="counts">29 STORIES &middot; 6 CONTINENTS &middot; 13 SCENES</div>
     <div class="market">MARKETS (FRI CLOSE &mdash; SAT SHUT) &mdash; GOLD $3,783 &middot; BRENT $91.63 &middot; NASDAQ -2.37%</div>
   </div>
 </div>
@@ -76,115 +85,75 @@
     <h1 class="serif">Bitcoin sinks to $40,833</h1>
     <div class="dek">Bitcoin sinks to $40,833 on Saturday &mdash; its lowest since January 2024 &mdash;
       after opening near $45,400; it closes near $43,000, down 5.2% on the day and
-      65.7% below its October record near $126,200. Friday&rsquo;s realized losses hit a
-      record $5 billion, and the 14-day RSI is 12.6, its lowest since November 2018.
-      The trigger: a US warning to rush post-quantum encryption.</div>
+      65.7% below its October record near $126,200. The trigger: a US warning to
+      rush post-quantum encryption.</div>
     <div class="src">CRYPTONEWS / TRADINGVIEW &nbsp;<span class="tag">CONFIRMED</span> &nbsp;LOW $40,833 &middot; CLOSE ~$43,000</div>
   </div>
-  <div class="map">
-    <svg width="236" height="118" viewBox="0 0 220 110" xmlns="http://www.w3.org/2000/svg">
-      <rect x="0" y="0" width="220" height="110" fill="#eef0ea"/>
-      <g fill="#c2b99e" stroke="#7d7663" stroke-width="0.7">
-        <path d="M7,8 L24,4 L43,6 L52,5 L61,11 L70,13 L76,20 L67,28 L64,34 L61,42 L55,46 L46,47 L39,36 L34,30 L34,22 L24,13 L15,14 L9,13 Z"/>
-        <path d="M82,3 L98,4 L95,13 L76,13 Z"/>
-        <path d="M61,55 L73,55 L79,63 L85,68 L88,71 L85,80 L79,88 L73,96 L67,104 L66,89 L64,76 L61,63 Z"/>
-        <path d="M104,33 L104,27 L110,21 L116,17 L122,17 L128,13 L128,4 L122,4 L116,11 L113,14 L110,25 L107,30 Z"/>
-        <path d="M100,51 L104,38 L110,33 L116,32 L122,36 L128,37 L131,40 L134,51 L141,55 L139,63 L134,72 L131,80 L128,89 L122,93 L120,91 L119,85 L117,79 L118,72 L116,63 L105,59 L100,54 Z"/>
-        <path d="M128,4 L141,4 L153,3 L165,0 L177,2 L189,3 L202,4 L214,8 L220,8 L217,13 L208,13 L208,21 L202,25 L196,30 L193,34 L190,36 L188,31 L185,36 L183,40 L177,46 L174,55 L171,57 L168,51 L165,45 L159,42 L156,46 L153,42 L150,42 L147,42 L144,41 L141,39 L137,38 L134,38 L131,33 L128,33 L128,28 L127,25 L128,21 L128,13 Z"/>
-        <path d="M179,79 L186,75 L193,74 L197,73 L202,81 L204,86 L202,94 L196,95 L189,90 L183,92 L180,88 Z"/>
-        <circle cx="175" cy="62" r="1.6"/><circle cx="180" cy="64" r="1.6"/><circle cx="185" cy="66" r="1.6"/>
-        <circle cx="193" cy="28" r="1.6"/><circle cx="195" cy="32" r="1.6"/>
-        <circle cx="110" cy="18" r="1.6"/>
-      </g>
-      <g fill="#a31621">
-        <circle cx="144" cy="42" r="3.2"/><circle cx="183" cy="35" r="3.2"/>
-        <circle cx="128" cy="21" r="3.2"/><circle cx="107" cy="40" r="3.2"/>
-        <circle cx="134" cy="40" r="3.2"/><circle cx="47" cy="40" r="3.2"/>
-      </g>
-      <g font-family="Helvetica, Arial, sans-serif" font-size="7.5" fill="#111">
-        <text x="147" y="52">HORMUZ</text><text x="186" y="33">FUJIAN</text>
-        <text x="131" y="18">KYIV</text><text x="48" y="28">U.S.</text>
-      </g>
-    </svg>
-    <div class="cap">WHERE THE DAY HAPPENED</div>
+  <div class="pic">
+    <img src="scenes/01-bitcoin.png" alt="Bitcoin coin tumbling down a plunging chart">
+    <div class="cap">SCENE 01 &mdash; THE CRASH, DRAWN</div>
   </div>
 </div>
 
-<div class="sec-head">THE BIG STORIES &mdash; <span>12 SCENES</span></div>
+<div class="sec-head">THE BIG STORIES &mdash; <span>12 MORE SCENES, DRAWN</span></div>
 <div class="scenes">
-  <div class="card"><div class="anchor">HORMUZ</div><div class="t">F-16 crashes near strait; pilot rescued</div><div class="s">GUARDIAN &middot; <span class="tag reported">REPORTED</span> &middot; 4 DEC</div></div>
-  <div class="card"><div class="anchor">FUJIAN</div><div class="t">Tunnel truck fire kills 26 in China</div><div class="s">STATE MEDIA &middot; <span class="tag">CONFIRMED</span> &middot; 4 DEC EVE</div></div>
-  <div class="card"><div class="anchor">REKO DIQ</div><div class="t">Separatists seize 30 hostages at copper-gold mine</div><div class="s">REUTERS / AP &middot; <span class="tag reported">REPORTED</span></div></div>
-  <div class="card"><div class="anchor">KYIV</div><div class="t">Missile hits mall; 4 killed, 12 hurt; dam town struck</div><div class="s">REUTERS &middot; <span class="tag">CONFIRMED</span></div></div>
-  <div class="card"><div class="anchor">FORT HOOD</div><div class="t">Army to execute Nidal Hasan on Saturday, first since 1961</div><div class="s">AP &middot; <span class="tag">CONFIRMED</span></div></div>
-  <div class="card"><div class="anchor">SPACE WEAPON</div><div class="t">China fired satellite interceptor at missile in first test</div><div class="s">REUTERS &middot; <span class="tag reported">REPORTED</span></div></div>
-  <div class="card"><div class="anchor">NVIDIA</div><div class="t">Filing delayed; board probes Huang over export controls</div><div class="s">SEC / WSJ &middot; <span class="tag">CONFIRMED</span></div></div>
-  <div class="card"><div class="anchor">SENKAKU</div><div class="t">Japan scrambles jets as Russian helo nears islands</div><div class="s">JAPAN MOD &middot; <span class="tag reported">REPORTED</span></div></div>
-  <div class="card"><div class="anchor">TUNISIA</div><div class="t">23 migrants dead off coast, incl. 4 children</div><div class="s">AP &middot; <span class="tag">CONFIRMED</span></div></div>
-  <div class="card"><div class="anchor">GAZA</div><div class="t">Floods swamp tent camps; meningitis rises, fuel nearly out</div><div class="s">UN / AL JAZEERA &middot; <span class="tag">CONFIRMED</span></div></div>
-  <div class="card"><div class="anchor">DOHA</div><div class="t">MI6 chief warns AI risks &lsquo;catastrophic&rsquo;; urges China hotline</div><div class="s">REUTERS &middot; <span class="tag">CONFIRMED</span></div></div>
-  <div class="card"><div class="anchor">SAUDI&ndash;YEMEN</div><div class="t">Coalition launches &lsquo;decisive&rsquo; response; Sanaa hit</div><div class="s">REUTERS &middot; <span class="tag">CONFIRMED</span></div></div>
+  <div class="card"><div class="pic"><img src="scenes/02-hormuz.png" alt="Fighter jet falling over a strait" style="object-position:50% 15%"><span class="num">02 &middot; HORMUZ</span></div><div class="txt"><div class="t">F-16 crashes near strait; pilot rescued</div><div class="s">GUARDIAN &middot; <span class="tag reported">REPORTED</span> &middot; 4 DEC</div></div></div>
+  <div class="card"><div class="pic"><img src="scenes/03-fujian.png" alt="Flames pouring from a tunnel mouth"><span class="num">03 &middot; FUJIAN</span></div><div class="txt"><div class="t">Tunnel truck fire kills 26 in China</div><div class="s">STATE MEDIA &middot; <span class="tag">CONFIRMED</span> &middot; 4 DEC EVE</div></div></div>
+  <div class="card"><div class="pic"><img src="scenes/04-reko-diq.png" alt="Terraced open-pit mine in desert mountains"><span class="num">04 &middot; REKO DIQ</span></div><div class="txt"><div class="t">Separatists seize 30 hostages at copper-gold mine</div><div class="s">REUTERS / AP &middot; <span class="tag reported">REPORTED</span></div></div></div>
+  <div class="card"><div class="pic"><img src="scenes/05-kyiv.png" alt="Shopping mall struck, smoke rising"><span class="num">05 &middot; KYIV</span></div><div class="txt"><div class="t">Missile hits mall; 4 killed, 12 hurt; dam town struck</div><div class="s">REUTERS &middot; <span class="tag">CONFIRMED</span></div></div></div>
+  <div class="card"><div class="pic"><img src="scenes/06-fort-hood.png" alt="Military courthouse with flag"><span class="num">06 &middot; FORT HOOD</span></div><div class="txt"><div class="t">Army to execute Nidal Hasan on Saturday, first since 1961</div><div class="s">AP &middot; <span class="tag">CONFIRMED</span></div></div></div>
+  <div class="card"><div class="pic"><img src="scenes/07-space-weapon.png" alt="Satellite firing a beam at a missile"><span class="num">07 &middot; SPACE WEAPON</span></div><div class="txt"><div class="t">China fired satellite interceptor at missile in first test</div><div class="s">REUTERS &middot; <span class="tag reported">REPORTED</span></div></div></div>
+  <div class="card"><div class="pic"><img src="scenes/08-nvidia.png" alt="Inspector examining a computer chip"><span class="num">08 &middot; NVIDIA</span></div><div class="txt"><div class="t">Filing delayed; board probes Huang over export controls</div><div class="s">SEC / WSJ &middot; <span class="tag">CONFIRMED</span></div></div></div>
+  <div class="card"><div class="pic"><img src="scenes/09-senkaku.png" alt="Fighter jets over rocky islands"><span class="num">09 &middot; SENKAKU</span></div><div class="txt"><div class="t">Japan scrambles jets as Russian helo nears islands</div><div class="s">JAPAN MOD &middot; <span class="tag reported">REPORTED</span></div></div></div>
+  <div class="card"><div class="pic"><img src="scenes/10-tunisia.png" alt="Overcrowded migrant boat at dusk"><span class="num">10 &middot; TUNISIA</span></div><div class="txt"><div class="t">23 migrants dead off coast, incl. 4 children</div><div class="s">AP &middot; <span class="tag">CONFIRMED</span></div></div></div>
+  <div class="card"><div class="pic"><img src="scenes/11-gaza.png" alt="Flooded tent camp, families wading"><span class="num">11 &middot; GAZA</span></div><div class="txt"><div class="t">Floods swamp tent camps; meningitis rises, fuel nearly out</div><div class="s">UN / AL JAZEERA &middot; <span class="tag">CONFIRMED</span></div></div></div>
+  <div class="card"><div class="pic"><img src="scenes/12-mi6.png" alt="Spy chief at a podium before a robot head"><span class="num">12 &middot; DOHA</span></div><div class="txt"><div class="t">MI6 chief warns AI risks &lsquo;catastrophic&rsquo;; urges China hotline</div><div class="s">REUTERS &middot; <span class="tag">CONFIRMED</span></div></div></div>
+  <div class="card"><div class="pic"><img src="scenes/13-saudi-yemen.png" alt="Port pier struck, warship and skyline"><span class="num">13 &middot; SAUDI&ndash;YEMEN</span></div><div class="txt"><div class="t">Coalition launches &lsquo;decisive&rsquo; response; Sanaa hit</div><div class="s">REUTERS &middot; <span class="tag">CONFIRMED</span></div></div></div>
 </div>
 
-<div class="sec-head">THE DAY IN BRIEF &mdash; <span>35 MORE STORIES</span></div>
+<div class="continents">
+  <div class="h">WHERE THE DAY HAPPENED &mdash; <span>SIX CONTINENTS</span></div>
+  <div class="counts">ASIA 7 &middot; N. AMERICA 7 &middot; AFRICA 4 &middot; MIDDLE EAST 4 &middot; EUROPE 3 &middot; S. AMERICA 1 &middot; OCEANIA 1 &middot; GLOBAL 2</div>
+</div>
+
+<div class="sec-head">THE DAY IN BRIEF &mdash; <span>16 MORE STORIES</span></div>
 <div class="list">
   <div>
     <div class="item"><div class="t">Bolton gets 6 months for classified files</div><div class="s">INSHORTS &middot; REPORTED &middot; 4 DEC</div></div>
-    <div class="item"><div class="t">Trump names Mike Waltz press secretary</div><div class="s">AP &middot; REPORTED</div></div>
-    <div class="item"><div class="t">Russia summons UK, French envoys over &lsquo;fake&rsquo; transcript</div><div class="s">REUTERS &middot; REPORTED</div></div>
-    <div class="item"><div class="t">Hezbollah protests turn tense in Beirut</div><div class="s">ROUNDUP &middot; REPORTED</div></div>
-    <div class="item"><div class="t">Three get life for Abby Choi murder</div><div class="s">HONG KONG COURT &middot; CONFIRMED</div></div>
-    <div class="item"><div class="t">ICC hears Duterte death-squad testimony</div><div class="s">AP &middot; REPORTED</div></div>
-    <div class="item"><div class="t">ICE officer shoots man in Texas; in hospital</div><div class="s">AP &middot; REPORTED</div></div>
+    <div class="item"><div class="t">Trump Media hit with $25M margin call</div><div class="s">REUTERS &middot; REPORTED</div></div>
+    <div class="item"><div class="t">Ebola tops 12,515 cases, 6,166 dead</div><div class="s">AFRICA CDC &middot; CONFIRMED</div></div>
+    <div class="item"><div class="t">Putin to skip Trump-hosted G20; Lavrov to lead</div><div class="s">REUTERS &middot; REPORTED</div></div>
+    <div class="item"><div class="t">Gunmen kill at least 50 in Nigeria&rsquo;s Plateau State</div><div class="s">ROUNDUP &middot; REPORTED</div></div>
+    <div class="item"><div class="t">FAA flags 12 airports for possible Saturday stops</div><div class="s">TRAVEL &amp; TOUR WORLD &middot; REPORTED</div></div>
+  </div>
+  <div>
     <div class="item"><div class="t">Gambia votes as Barrow seeks third term</div><div class="s">ROUNDUP &middot; REPORTED</div></div>
-    <div class="item"><div class="t">Ukraine enforces all-day power cuts</div><div class="s">ROUNDUP &middot; REPORTED</div></div>
     <div class="item"><div class="t">Ukraine strikes plants in Nizhny Novgorod, Krasnodar</div><div class="s">INSHORTS &middot; REPORTED</div></div>
     <div class="item"><div class="t">Zelenskyy names new Marine Corps chief</div><div class="s">INSHORTS &middot; REPORTED</div></div>
     <div class="item"><div class="t">Japan weighs &yen;100,000 a year after tax cut ends</div><div class="s">SIMPLELIFE &middot; REPORTED</div></div>
+    <div class="item"><div class="t">SpiceJet halts scheduled flights for six days</div><div class="s">ROUNDUP &middot; REPORTED</div></div>
   </div>
   <div>
-    <div class="item"><div class="t">SpiceJet halts scheduled flights for six days</div><div class="s">ROUNDUP &middot; REPORTED</div></div>
-    <div class="item"><div class="t">FAA flags 12 airports for possible Saturday stops</div><div class="s">FAA &middot; REPORTED</div></div>
-    <div class="item"><div class="t">Trump Media hit with $25M margin call on $200M bitcoin loan</div><div class="s">REUTERS &middot; REPORTED</div></div>
     <div class="item"><div class="t">Metaplanet may sell part of bitcoin stash</div><div class="s">BITKAN &middot; REPORTED</div></div>
-    <div class="item"><div class="t">Bitcoin ETFs: $716M out on 3 Dec; Nov record &minus;$6.2B</div><div class="s">FARSIDE &middot; CONFIRMED</div></div>
     <div class="item"><div class="t">Fear &amp; Greed Index at 9 &mdash; extreme fear</div><div class="s">ALTERNATIVE.ME &middot; CONFIRMED</div></div>
-    <div class="item"><div class="t">Warren presses Congress to cut Iran-war funding</div><div class="s">MEDIUM &middot; REPORTED</div></div>
     <div class="item"><div class="t">Trump: Epstein files bill hasn&rsquo;t reached him yet</div><div class="s">INSHORTS &middot; REPORTED</div></div>
     <div class="item"><div class="t">OECD cuts Argentina 2026 growth outlook to 0.8%</div><div class="s">HORIZON &middot; REPORTED</div></div>
-    <div class="item"><div class="t">US pandemic readiness gaps exposed &mdash; report</div><div class="s">MEDIUM &middot; REPORTED</div></div>
-    <div class="item"><div class="t">Doha Forum opens on &lsquo;Global Trust&rsquo;</div><div class="s">ROUNDUP &middot; REPORTED</div></div>
-    <div class="item"><div class="t">Ebola tops 12,515 cases, 6,166 dead</div><div class="s">AFRICA CDC &middot; CONFIRMED</div></div>
-  </div>
-  <div>
-    <div class="item"><div class="t">Gonz&aacute;lez &amp; Machado rally at Coromoto</div><div class="s">ROUNDUP &middot; REPORTED</div></div>
-    <div class="item"><div class="t">India: Myanmar stance unchanged; 325 nationals sought from Russia</div><div class="s">MEA &middot; REPORTED</div></div>
-    <div class="item"><div class="t">India, Angola sign seven MoUs</div><div class="s">MEA &middot; REPORTED</div></div>
-    <div class="item"><div class="t">Putin to skip Trump-hosted G20; Lavrov to lead</div><div class="s">REUTERS &middot; REPORTED</div></div>
-    <div class="item"><div class="t">Gunmen kill at least 50 in Nigeria&rsquo;s Plateau State</div><div class="s">ROUNDUP &middot; REPORTED</div></div>
-    <div class="item"><div class="t">SpaceX targets Falcon 9 NROL-132 launch</div><div class="s">ROUNDUP &middot; REPORTED</div></div>
     <div class="item"><div class="t">Sydney in 40&deg;C heat; total fire bans</div><div class="s">ROUNDUP &middot; REPORTED</div></div>
-    <div class="item"><div class="t">KwaZulu-Natal battered by gales and hail</div><div class="s">ROUNDUP &middot; REPORTED</div></div>
-    <div class="item"><div class="t">Indonesia: student death exposes school bullying</div><div class="s">HORIZON &middot; REPORTED</div></div>
-    <div class="item"><div class="t">Leaflet plane flies over Havana urging elections</div><div class="s">AP &middot; REPORTED</div></div>
-    <div class="item"><div class="t">Markets (Fri close): Nikkei &minus;2.70%, Hang Seng &minus;1.17%, gold $3,783</div><div class="s">HORIZON &middot; CONFIRMED</div></div>
   </div>
 </div>
 
 <div class="bottom">
   <div class="timeline">
     <div class="tl-head">THE NEWS CYCLE &mdash; UTC</div>
-    <div class="tl"><b>4 DEC EVE</b> Bitcoin flash crash to ~$41,666 &nbsp;&middot;&nbsp; <b>5 DEC 13:09</b> BTC $40,833, lowest since Jan 2024 &nbsp;&middot;&nbsp; <b>5 DEC 17:00</b> BTC rebounds to ~$45,000 &nbsp;&middot;&nbsp; <b>5 DEC EVE</b> Coalition&rsquo;s &lsquo;decisive&rsquo; response; MI6 warns on AI in Doha</div>
+    <div class="tl"><b>4 DEC EVE</b> BTC flash crash ~$41,666 &nbsp;&middot;&nbsp; <b>5 DEC 13:09</b> BTC $40,833, lowest since Jan 2024 &nbsp;&middot;&nbsp; <b>5 DEC 17:00</b> BTC rebounds ~$45,000 &nbsp;&middot;&nbsp; <b>5 DEC EVE</b> &lsquo;decisive&rsquo; response; MI6 warns on AI</div>
   </div>
   <div class="foot">
     <div class="box"><h4>DATE CHECK <span>&mdash; READ THIS</span></h4>
       Bitcoin&rsquo;s Saturday low ($40,833 at 13:09 UTC) is the day&rsquo;s own low &mdash; below
-      Friday evening&rsquo;s ~$41,666 (Bitstamp). Friday&rsquo;s realized losses hit a record
-      $5 billion. Fujian fire was Friday evening local (4 Dec); the toll of 26 was
-      confirmed 5 Dec. The F-16 crash and Bolton&rsquo;s sentence are 4 Dec, reported 5 Dec.
-      Excluded: Sarov deaths, Papua toll 62, Finland buildup, US jobs &minus;6,000
-      and Nvidia&rsquo;s 10-Q delay were 4 Dec news, in yesterday&rsquo;s issue. Saturday: stock markets closed
-      &mdash; figures are Friday&rsquo;s close.</div>
+      Friday evening&rsquo;s ~$41,666 (Bitstamp). Fujian fire was Friday evening local (4 Dec);
+      the toll of 26 was confirmed 5 Dec. The F-16 crash and Bolton&rsquo;s sentence are 4 Dec,
+      reported 5 Dec. Excluded: Sarov deaths, Papua toll 62, Finland buildup, US jobs &minus;6,000
+      and Nvidia&rsquo;s 10-Q delay were 4 Dec news, in yesterday&rsquo;s issue.</div>
     <div class="box"><h4>HOW TO READ <span>THE LABELS</span></h4>
       <b>CONFIRMED</b> = reported by 2+ sources &nbsp;<b>OFFICIAL</b> = government or company statement &nbsp;<b>REPORTED</b> = single source; treat with care.</div>
     <div class="box"><h4>SOURCES</h4>
